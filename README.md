@@ -1,2 +1,3 @@
 # creat-new-project-
-this project is creat is by akmal in 01/01/2026
+# this is local system.
+this project2 is careat by akmal khan
